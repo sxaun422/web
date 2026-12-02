@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3位數 1A2B 猜數字大師</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>🎯 1A2B 數字猜謎</h1>
+    <p class="subtitle">請猜一組 數字不重複 的 3 位數：</p>
+    
+    <div class="input-group">
+      <input type="text" id="userGuess" maxlength="3" placeholder="例如：123">
+      <button id="submitBtn">送出猜測</button>
+      <button id="restartBtn" class="secondary">重新開始</button>
+    </div>
+
+    <div id="message" class="message">遊戲開始！請輸入數字。</div>
+
+    <div class="history-container">
+      <h3>📜 猜測紀錄</h3>
+      <ul id="historyList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
